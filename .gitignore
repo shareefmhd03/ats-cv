@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+# CVs are personal: never commit them
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+cv.json
+*-report.md
